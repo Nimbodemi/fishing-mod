@@ -28,7 +28,7 @@ public class Fisher implements ClientModInitializer {
     }
 
     // your friend's server address, exactly as typed in the server list
-    private static final String FRIEND_SERVER = "change.me.example";
+    private static final String FRIEND_SERVER = "mc.hypixel.net";
 
     // single-player or your friend's server only; never Hypixel
     private static boolean allowed(Minecraft client) {
