@@ -36,7 +36,7 @@ public class Fisher implements ClientModInitializer {
         var server = client.getCurrentServer();
         if (server == null) return false;
         String ip = server.ip.trim().toLowerCase();
-        return ip.equals(FRIEND_SERVER.toLowerCase())
+        return ip.equals(FRIEND_SERVER.toLowerCase());
     }
 
     private void tick(Minecraft client) {
